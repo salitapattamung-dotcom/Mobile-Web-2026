@@ -1,0 +1,178 @@
+{
+  "msi-claw-8-ai+-a2vm-271thy": {
+    "id": "msi-claw-8-ai+-a2vm-271thy",
+    "name": "MSI Claw 8 AI+ A2VM-271THY",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14721-1.png",
+    "cpu": "Intel Core Ultra 7 258V",
+    "gpu": "Intel Arc Graphics 140V",
+    "ram": "32 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "8.0 inch (1920x1200) Full HD+",
+    "price": 35490
+  },
+  "msi-prestige-n16-flip-ai+-c1xmt-083thy": {
+    "id": "msi-prestige-n16-flip-ai+-c1xmt-083thy",
+    "name": "MSI Prestige N16 Flip AI+ C1XMT-083THY",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14720-1.png",
+    "cpu": "NVIDIA Grace 20-core",
+    "gpu": "Blackwell RTX 6144-core GPU",
+    "ram": "128 GB LPDDR5X On Board",
+    "storage": "2TB SSD PCIe M.2 Gen 4",
+    "size": "16.0 inch (3840x2400) UHD 4K",
+    "price": 229990
+  },
+  "msi-cyborg-15-black-edition-a13veo-2635thy": {
+    "id": "msi-cyborg-15-black-edition-a13veo-2635thy",
+    "name": "MSI Cyborg 15 Black Edition A13VEO-2635THY",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14719-1.png",
+    "cpu": "Intel Core i5-13420H",
+    "gpu": "GeForce RTX 4050",
+    "ram": "8 GB DDR4",
+    "storage": "512 GB SSD PCIe M.2 Gen 4",
+    "size": "15.6 inch (1920x1080) Full HD",
+    "price": 34990
+  },
+  "msi-raider-18-max-hx-a2wi-1461th": {
+    "id": "msi-raider-18-max-hx-a2wi-1461th",
+    "name": "MSI Raider 18 Max HX A2WI-1461TH",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14718-1.png",
+    "cpu": "Intel Core Ultra 9 290HX Plus",
+    "gpu": "GeForce RTX 5080",
+    "ram": "32 GB DDR5",
+    "storage": "2TB SSD PCIe M.2 Gen 4",
+    "size": "18.0 inch (3840x2400) UHD+",
+    "price": 155990
+  },
+  "msi-raider-18-max-hx-a2wj-1467th": {
+    "id": "msi-raider-18-max-hx-a2wj-1467th",
+    "name": "MSI Raider 18 Max HX A2WJ-1467TH",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14717-1.png",
+    "cpu": "Intel Core Ultra 9 290HX Plus",
+    "gpu": "GeForce RTX 5090",
+    "ram": "64 GB DDR5",
+    "storage": "2TB SSD PCIe M.2 Gen 4",
+    "size": "18.0 inch (3840x2400) UHD+",
+    "price": 197995
+  },
+  "msi-stealth-16-ai+-b3wh-026th": {
+    "id": "msi-stealth-16-ai+-b3wh-026th",
+    "name": "MSI Stealth 16 AI+ B3WH-026TH",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14716-1.png",
+    "cpu": "Intel Core Ultra 9 386H",
+    "gpu": "GeForce RTX 5070 Ti",
+    "ram": "16 GB DDR5",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "16.0 inch (2560x1600) QHD+",
+    "price": 92990
+  },
+  "acer-aspire-lite-14-butterbear-“sawasdee”-limited-edition": {
+    "id": "acer-aspire-lite-14-butterbear-“sawasdee”-limited-edition",
+    "name": "Acer Aspire Lite 14-Butterbear “Sawasdee” Limited Edition",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14715-1.png",
+    "cpu": "AMD Ryzen 7 7730U",
+    "gpu": "Radeon RX Vega 8",
+    "ram": "16 GB DDR4",
+    "storage": "512 GB SSD PCIe M.2 Gen 3",
+    "size": "14.5 inch (1920x1200) Full HD+",
+    "price": 25990
+  },
+  "lenovo-yoga-pro-9n-15n1x11-83sr001mta": {
+    "id": "lenovo-yoga-pro-9n-15n1x11-83sr001mta",
+    "name": "Lenovo Yoga Pro 9n 15N1X11-83SR001MTA",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14714-1.png",
+    "cpu": "NVIDIA Grace 20-core",
+    "gpu": "Blackwell RTX 6144-core GPU",
+    "ram": "64 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "15.3 inch (2560x1600) 2.5K",
+    "price": 149990
+  },
+  "lenovo-yoga-pro-9n-15n1x11-83sr001lta": {
+    "id": "lenovo-yoga-pro-9n-15n1x11-83sr001lta",
+    "name": "Lenovo Yoga Pro 9n 15N1X11-83SR001LTA",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14713-1.png",
+    "cpu": "NVIDIA Grace 18-core",
+    "gpu": "Blackwell RTX 5120-core GPU",
+    "ram": "32 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "15.3 inch (2560x1600) 2.5K",
+    "price": 109990
+  },
+  "asus-proart-p14-h7407ba-su883wa": {
+    "id": "asus-proart-p14-h7407ba-su883wa",
+    "name": "Asus ProArt P14 H7407BA-SU883WA",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14712-1.png",
+    "cpu": "NVIDIA Grace 20-core",
+    "gpu": "Blackwell RTX 6144-core GPU",
+    "ram": "64 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "14.0 inch (2880x1800) 2.8K",
+    "price": 179990
+  },
+  "asus-proart-p16-h7607ba-se899wa": {
+    "id": "asus-proart-p16-h7607ba-se899wa",
+    "name": "Asus ProArt P16 H7607BA-SE899WA",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14711-1.png",
+    "cpu": "NVIDIA Grace 20-core",
+    "gpu": "Blackwell RTX 6144-core GPU",
+    "ram": "128 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "16.0 inch (3840x2400) UHD 4K",
+    "price": 249990
+  },
+  "asus-proart-p16-h7607ba-se803wa": {
+    "id": "asus-proart-p16-h7607ba-se803wa",
+    "name": "Asus ProArt P16 H7607BA-SE803WA",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14710-1.png",
+    "cpu": "NVIDIA Grace 20-core",
+    "gpu": "Blackwell RTX 6144-core GPU",
+    "ram": "48 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "16.0 inch (3840x2400) UHD 4K",
+    "price": 159990
+  },
+  "msi-crosshair-a16-hx-mlg-edition-e8wgk-096thy": {
+    "id": "msi-crosshair-a16-hx-mlg-edition-e8wgk-096thy",
+    "name": "MSI Crosshair A16 HX MLG Edition E8WGK-096THY",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14709-1.png",
+    "cpu": "AMD Ryzen 9 8940HX",
+    "gpu": "GeForce RTX 5070",
+    "ram": "16 GB DDR5",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "16.0 inch (2560x1600) QHD+",
+    "price": 77990
+  },
+  "msi-claw-8-ex-ai+-cg3em-launch-pack-004th": {
+    "id": "msi-claw-8-ex-ai+-cg3em-launch-pack-004th",
+    "name": "MSI Claw 8 EX AI+ CG3EM Launch Pack-004TH",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14708-1.png",
+    "cpu": "Intel Arc G3 Extreme",
+    "gpu": "Intel Arc B390 12 Xe3 Panther Lake iGPU",
+    "ram": "32 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "8.0 inch (1920x1200) Full HD+",
+    "price": 50990
+  },
+  "msi-prestige-n16-flip-ai+-c1xmt-202thy": {
+    "id": "msi-prestige-n16-flip-ai+-c1xmt-202thy",
+    "name": "MSI Prestige N16 Flip AI+ C1XMT-202THY",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14707-1.png",
+    "cpu": "NVIDIA Grace 20-core",
+    "gpu": "Blackwell RTX 6144-core GPU",
+    "ram": "128 GB LPDDR5X On Board",
+    "storage": "2TB SSD PCIe M.2 Gen 4",
+    "size": "16.0 inch (3840x2400) UHD 4K",
+    "price": 234990
+  },
+  "msi-prestige-n16-flip-ai+-c1xmt-203thy": {
+    "id": "msi-prestige-n16-flip-ai+-c1xmt-203thy",
+    "name": "MSI Prestige N16 Flip AI+ C1XMT-203THY",
+    "image": "https://notebookspec.com/resize/200x150//storage/notebook/14706-1.png",
+    "cpu": "NVIDIA Grace 20-core",
+    "gpu": "Blackwell RTX 6144-core GPU",
+    "ram": "64 GB LPDDR5X On Board",
+    "storage": "1TB SSD PCIe M.2 Gen 4",
+    "size": "16.0 inch (2880x1800) 3K",
+    "price": 149990
+  }
+}

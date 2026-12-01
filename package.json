@@ -1,0 +1,14 @@
+{
+  "name": "lab02-express-search",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "extract": "node extract.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

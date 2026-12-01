@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab02 ค้นหาโน้ตบุ๊ก</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>ค้นหาโน้ตบุ๊ก</h1>
+    <form id="search-form">
+      <label for="q">คำค้น</label>
+      <input id="q" name="q" type="search" placeholder="เช่น Raider, Intel">
+      <label for="max">ราคาสูงสุด (บาท)</label>
+      <input id="max" name="max" type="number" inputmode="numeric" min="0" step="1000">
+      <button type="submit">ค้นหา</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ul id="results" class="results"></ul>
+  </main>
+  <script src="app.js"></script>
+  <footer>
+    <p>&copy; Mobile Web 2026 : Lab02 โดย 683380270-6 : Salita Padtamung  [salita.p@kkumail.com] </p>
+  </footer>
+</body>
+</html>
